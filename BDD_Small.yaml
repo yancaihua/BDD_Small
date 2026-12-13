@@ -1,0 +1,18 @@
+path: E:/YOLOv11/datasets/BDD_Small
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 9
+
+names:
+  0: car
+  1: bus
+  2: truck
+  3: person
+  4: rider
+  5: bike
+  6: motor
+  7: traffic_light
+  8: traffic_sign
