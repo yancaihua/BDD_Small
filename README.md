@@ -28,21 +28,12 @@ To support reproducible evaluation and direct traceability back to the official 
 
 ```text
 BDD_Small/
-├── BDD_Small.yaml
+├── BDD_Small.zip          # Packed dataset (train/valid/test images & YOLO labels)
+├── BDD_Small.yaml         # YOLO dataset configuration
 ├── README.md
-├── splits/
-│   ├── train.txt          # 7,000 official image filenames
-│   ├── valid.txt          # 2,000 official image filenames
-│   └── test.txt           # 1,000 official image filenames
-├── train/
-│   ├── images/            # 7,000 original 1280×720 .jpg images
-│   └── labels/            # 7,000 YOLO .txt annotation files
-├── valid/
-│   ├── images/            # 2,000 original 1280×720 .jpg images
-│   └── labels/            # 2,000 YOLO .txt annotation files
-└── test/
-    ├── images/            # 1,000 original 1280×720 .jpg images
-    └── labels/            # 1,000 YOLO .txt annotation files
+├── train.txt              # 7,000 official image filenames
+├── valid.txt              # 2,000 official image filenames
+└── test.txt               # 1,000 official image filenames
 ```
 
 ---
